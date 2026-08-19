@@ -1,0 +1,6 @@
+# Simulation executables
+*_sim
+/sim
+
+# Wavefrom files
+*.vcd

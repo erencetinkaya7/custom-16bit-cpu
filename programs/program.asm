@@ -1,0 +1,16 @@
+LDI r1, 0
+LDI r2, 1
+LDI r3, 5
+LDI r6, 0
+
+LOOP:
+ADD r1, r1, r2
+ADD r6, r6, r1
+BEQ r1, r3, END
+JMP LOOP
+
+END:
+LDI r4, 20
+STORE r6, [r4]
+LOAD r5, [r4]
+HALT
