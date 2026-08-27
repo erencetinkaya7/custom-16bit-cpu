@@ -1,38 +1,61 @@
-# Custom 16-bit CPU
+<div align="center">
 
-A simple 16-bit CPU implemented in SystemVerilog as a learning project for RTL design and computer architecture.
+# ⚙️ Custom 16-bit CPU
 
-## Features
+### A simple custom CPU built from scratch in SystemVerilog.
 
-- 16-bit custom instruction format
-- 8 general-purpose 8-bit registers
-- Multi-cycle control unit with FSM
-- ALU with arithmetic and logic operations
-- Instruction memory and data memory
-- Conditional branch and unconditional jump
-- LOAD and STORE instructions
-- NOP and HALT support
-- Simple Python assembler
-- Program loading with `$readmemh`
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-RTL-blue)
+![CPU](https://img.shields.io/badge/CPU-16--bit-purple)
+![ISA](https://img.shields.io/badge/ISA-Custom-orange)
+![Architecture](https://img.shields.io/badge/Control-Multi--Cycle-success)
 
-## Instruction Set
+**Custom ISA · Multi-cycle control · Python assembler · SystemVerilog**
+
+</div>
+
+---
+
+## 🚀 Overview
+
+A simple **16-bit custom CPU** implemented in SystemVerilog as a hands-on learning project for RTL design and computer architecture.
+
+This project was built to explore the fundamentals of processor design before moving on to standard architectures such as RISC-V.
+
+### ✨ Features
+
+- ✅ 16-bit custom instruction format
+- ✅ 8 general-purpose 8-bit registers
+- ✅ Multi-cycle control unit with FSM
+- ✅ Arithmetic and logic ALU
+- ✅ Instruction and data memory
+- ✅ Conditional branch and unconditional jump
+- ✅ `LOAD` / `STORE`
+- ✅ `NOP` / `HALT`
+- ✅ Simple Python assembler
+- ✅ Program loading with `$readmemh`
+
+---
+
+## 🧩 Instruction Set
 
 | Instruction | Description |
 |---|---|
-| ADD | Add two registers |
-| SUB | Subtract two registers |
-| AND | Bitwise AND |
-| OR | Bitwise OR |
-| XOR | Bitwise XOR |
-| LDI | Load immediate value |
-| LOAD | Load data from memory |
-| STORE | Store data to memory |
-| BEQ | Branch if equal |
-| JMP | Unconditional jump |
-| NOP | No operation |
-| HALT | Stop execution |
+| `ADD` | Add two registers |
+| `SUB` | Subtract two registers |
+| `AND` | Bitwise AND |
+| `OR` | Bitwise OR |
+| `XOR` | Bitwise XOR |
+| `LDI` | Load immediate value |
+| `LOAD` | Load data from memory |
+| `STORE` | Store data to memory |
+| `BEQ` | Branch if equal |
+| `JMP` | Unconditional jump |
+| `NOP` | No operation |
+| `HALT` | Stop execution |
 
-## Project Structure
+---
+
+## 📁 Project Structure
 
 ```text
 rtl/        SystemVerilog RTL modules
@@ -41,7 +64,9 @@ programs/   Assembly and memory files
 tools/      Python assembler
 ```
 
-## Example Program
+---
+
+## 💻 Example Program
 
 ```asm
 LDI r1, 0
@@ -62,7 +87,7 @@ LOAD r5, [r4]
 HALT
 ```
 
-This program calculates:
+The program calculates:
 
 ```text
 1 + 2 + 3 + 4 + 5 = 15
@@ -70,9 +95,16 @@ This program calculates:
 
 The result is stored in data memory, loaded back into a register, and the CPU then halts.
 
-## Tools
+---
 
-- SystemVerilog
-- Icarus Verilog
-- GTKWave
-- Python 3
+## 🛠️ Tools
+
+`SystemVerilog` · `Icarus Verilog` · `GTKWave` · `Python 3`
+
+---
+
+<div align="center">
+
+**Digital Design · RTL · CPU Architecture · SystemVerilog**
+
+</div>
